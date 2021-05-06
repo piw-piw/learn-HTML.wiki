@@ -1,1 +1,1 @@
-Tu będą rzeczy do robienia gier w HTML, JavaScript: []()
+[Tu](https://github.com/piw-piw/learn-HTML/wiki/gra) będą rzeczy do robienia gier w HTML, JavaScript.
