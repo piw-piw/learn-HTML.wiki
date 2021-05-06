@@ -1,1 +1,1 @@
-[Tu](https://github.com/piw-piw/learn-HTML/wiki/gra) będą rzeczy do robienia gier w HTML, JavaScript.
+Tu będą różne poradniki i inne rzeczy jak zrobić coś na strony internetowe.
