@@ -11,7 +11,7 @@
 `}`
 
 `::-webkit-scrollbar-thumb {`\
-`background: dark_grey;`\
+`background: grey;`\
 `border-radius: 200px;`\
 `}`
 
