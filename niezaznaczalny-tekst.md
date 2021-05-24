@@ -13,8 +13,10 @@
 `object.style.userSelect="none"`
 
 ## Tabela
-**Domyślna wartość:** auto  
-**Dziedziczny:** nie  
-**Animowalny:** nie  
-**Wersja:** CSS3  
-**Składnia JavaScript:** object.style.userSelect="none"
+|Informacja|Dane|
+|-:|:-|
+| **Domyślna wartość:** | auto |
+| **Dziedziczny:** | nie |
+| **Animowalny:** | nie |
+| **Wersja:** | CSS3 |
+| **Składnia JavaScript:** | object.style.userSelect="none" |
